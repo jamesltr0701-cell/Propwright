@@ -1,0 +1,19 @@
+{
+  "name": "Propwright",
+  "version": "1.0.0",
+  "skill": "skill/propwright",
+  "files_sha256": {
+    ".gitignore": "53f0c100a33a56ebada040287b3d0f5dbab21c6ec6b66209fec5515c508f1144",
+    "LICENSE": "5fff249e213e430181940a2ad4f83de11f3ff3091456a46711e8f2c17e9c2e96",
+    "NOTICE": "862874733b974138907f52acdd82f18600809fe2a2ff0476b1a49ad141ed1a18",
+    "README.md": "202cfcf5b83e083245595619ce47bf052c0986fa8c99e7191360bd8e0fb169fc",
+    "README.zh-CN.md": "35e5b99d1275b840bdbc133d47fbbbdb0e3eb7ab6c2bfeb0b8b8e341cf46c746",
+    "docs/assets/propwright-hero-banner.png": "d1b2b805e3d083ebcc32768d557c45cab78abf7cc900dcb013d77339e84d81c5",
+    "docs/assets/propwright-hero-banner.svg": "8e939b710188224d122b59e2b9483ed1050e11f261015bf4136ad586ac2f055e",
+    "skill/propwright/LICENSE": "5fff249e213e430181940a2ad4f83de11f3ff3091456a46711e8f2c17e9c2e96",
+    "skill/propwright/NOTICE": "862874733b974138907f52acdd82f18600809fe2a2ff0476b1a49ad141ed1a18",
+    "skill/propwright/SKILL.md": "7c451fbc9a0ed1aa3b4fe1d1435df131fdce7e80463868d9a16341c9b3028d6e",
+    "skill/propwright/agents/openai.yaml": "00ae09465c08b6652a3f43d76a1111239815bc811ca9b889428c19880e72b91a",
+    "skill/propwright/references/props.md": "cd4095e594a17bb4331c894f47e65b56210738f70854f53dffeca12e016ed3f5"
+  }
+}

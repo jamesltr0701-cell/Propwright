@@ -1,0 +1,4 @@
+interface:
+  display_name: "Propwright"
+  short_description: "Design props and check physical continuity"
+  default_prompt: "Use $propwright to check which face of a key tag the camera sees before and after a handoff."
